@@ -1,0 +1,98 @@
+[
+  {
+    "timestamp": "2026-11-12T15:53:47.453Z",
+    "methane": 2.1,
+    "co": 9,
+    "oxygen": 20,
+    "temperature": 34,
+    "humidity": 65
+  },
+  {
+    "timestamp": "2026-11-13T08:34:18.356Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T08:35:51.970Z",
+    "methane": 1.2,
+    "co": 5,
+    "oxygen": 21,
+    "temperature": 28,
+    "humidity": 55
+  },
+  {
+    "timestamp": "2026-11-13T08:43:21.039Z",
+    "methane": 1.5,
+    "co": 8,
+    "oxygen": 21,
+    "temperature": 30,
+    "humidity": 60
+  },
+  {
+    "timestamp": "2026-11-13T09:03:06.346Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T09:23:17.473Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T09:43:06.337Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T09:43:32.148Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T18:16:54.925Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T18:16:55.910Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T18:22:01.711Z",
+    "methane": 3.5,
+    "co": 15,
+    "oxygen": 19,
+    "temperature": 38,
+    "humidity": 70
+  },
+  {
+    "timestamp": "2026-11-13T18:25:59.124Z",
+    "methane": 1.5,
+    "co": 8,
+    "oxygen": 21,
+    "temperature": 30,
+    "humidity": 60
+  }
+]

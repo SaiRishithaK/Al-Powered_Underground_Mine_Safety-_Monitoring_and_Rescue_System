@@ -1,0 +1,19 @@
+{
+  "roverId": "ROVER_01",
+  "methane": 1.5,
+  "co": 8,
+  "oxygen": 21,
+  "temperature": 30,
+  "humidity": 60,
+  "battery": 85,
+  "position": {
+    "x": 20,
+    "y": 30,
+    "z": 5
+  },
+  "riskLevel": "SAFE",
+  "riskScore": 0,
+  "riskColor": "green",
+  "recommendedAction": "CONTINUE MONITORING",
+  "workerDetected": false
+}

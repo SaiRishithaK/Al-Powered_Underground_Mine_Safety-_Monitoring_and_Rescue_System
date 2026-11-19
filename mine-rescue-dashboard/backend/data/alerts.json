@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1795024999009,
+    "riskLevel": "WARNING",
+    "riskScore": null,
+    "message": "Sensor model predicted a hazard (100.0% probability)",
+    "recommendedAction": "Verify readings with calibrated sensors and follow site safety procedures.",
+    "timestamp": "2026-11-18T18:03:19.009Z",
+    "source": "sensor_model",
+    "model": "RandomForestClassifier",
+    "predictionConfidence": 1,
+    "positionNed": {
+      "north_m": 0.00951154250651598,
+      "east_m": -0.0020070094615221024,
+      "down_m": 0.05943773686885834
+    },
+    "sensorReadings": {
+      "methane_ppm": 2442.68,
+      "carbon_monoxide_ppm": 20,
+      "temperature_c": 34.96,
+      "humidity_percent": 71.21
+    },
+    "sampleTimestamp": "2026-11-10T18:25:44.703566+00:00"
+  },
+  {
+    "id": 1794593815908,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T18:16:55.908Z"
+  },
+  {
+    "id": 1794593814924,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T18:16:54.924Z"
+  },
+  {
+    "id": 1794563012147,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T09:43:32.147Z"
+  },
+  {
+    "id": 1794562986335,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T09:43:06.335Z"
+  },
+  {
+    "id": 1794561797472,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T09:23:17.472Z"
+  },
+  {
+    "id": 1794560586345,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T09:03:06.345Z"
+  },
+  {
+    "id": 1794558858354,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-13T08:34:18.354Z"
+  },
+  {
+    "id": 1794498436704,
+    "riskLevel": "CRITICAL",
+    "riskScore": 100,
+    "message": "CRITICAL hazard detected in mine",
+    "recommendedAction": "EVACUATE / RESCUE TEAM ALERT",
+    "timestamp": "2026-11-12T15:47:16.704Z"
+  }
+]

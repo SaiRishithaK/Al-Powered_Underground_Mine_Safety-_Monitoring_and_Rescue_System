@@ -1,0 +1,3562 @@
+[
+  {
+    "id": "1795025019203-uln5p3",
+    "timestamp": "2026-11-10T18:26:19.277945+00:00",
+    "received_at": "2026-11-18T18:03:39.203Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01931152679026127,
+      "east_m": 0.0048829042352736,
+      "down_m": -0.7732793092727661
+    },
+    "readings": {
+      "methane_ppm": 2026.06,
+      "carbon_monoxide_ppm": 20.07,
+      "temperature_c": 37.93,
+      "humidity_percent": 78.31
+    }
+  },
+  {
+    "id": "1795025019095-0yozar",
+    "timestamp": "2026-11-10T18:26:19.149134+00:00",
+    "received_at": "2026-11-18T18:03:39.095Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.019636496901512146,
+      "east_m": 0.0016544675454497337,
+      "down_m": -0.7538950443267822
+    },
+    "readings": {
+      "methane_ppm": 2164.37,
+      "carbon_monoxide_ppm": 15.86,
+      "temperature_c": 37.85,
+      "humidity_percent": 71.02
+    }
+  },
+  {
+    "id": "1795025018986-5phw5b",
+    "timestamp": "2026-11-10T18:26:19.037365+00:00",
+    "received_at": "2026-11-18T18:03:38.986Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.020197633653879166,
+      "east_m": -0.001763931242749095,
+      "down_m": -0.729744553565979
+    },
+    "readings": {
+      "methane_ppm": 1929.24,
+      "carbon_monoxide_ppm": 21.15,
+      "temperature_c": 33.44,
+      "humidity_percent": 76.25
+    }
+  },
+  {
+    "id": "1795025018878-riama3",
+    "timestamp": "2026-11-10T18:26:18.900732+00:00",
+    "received_at": "2026-11-18T18:03:38.878Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02078901417553425,
+      "east_m": -0.00382078904658556,
+      "down_m": -0.7104701995849609
+    },
+    "readings": {
+      "methane_ppm": 1516.44,
+      "carbon_monoxide_ppm": 20.15,
+      "temperature_c": 33.45,
+      "humidity_percent": 72.15
+    }
+  },
+  {
+    "id": "1795025018758-8u720w",
+    "timestamp": "2026-11-10T18:26:18.829781+00:00",
+    "received_at": "2026-11-18T18:03:38.758Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.021464776247739792,
+      "east_m": -0.005224464926868677,
+      "down_m": -0.6912215948104858
+    },
+    "readings": {
+      "methane_ppm": 1957.11,
+      "carbon_monoxide_ppm": 16.11,
+      "temperature_c": 37.43,
+      "humidity_percent": 78.95
+    }
+  },
+  {
+    "id": "1795025018637-awksqd",
+    "timestamp": "2026-11-10T18:26:18.623402+00:00",
+    "received_at": "2026-11-18T18:03:38.637Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022254597395658493,
+      "east_m": -0.005900113377720118,
+      "down_m": -0.6720085144042969
+    },
+    "readings": {
+      "methane_ppm": 1801.15,
+      "carbon_monoxide_ppm": 15.48,
+      "temperature_c": 34.52,
+      "humidity_percent": 81.91
+    }
+  },
+  {
+    "id": "1795025018527-yxt5ef",
+    "timestamp": "2026-11-10T18:26:18.475962+00:00",
+    "received_at": "2026-11-18T18:03:38.527Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02314811944961548,
+      "east_m": -0.005863700527697802,
+      "down_m": -0.6527776718139648
+    },
+    "readings": {
+      "methane_ppm": 2227.23,
+      "carbon_monoxide_ppm": 20.28,
+      "temperature_c": 32.67,
+      "humidity_percent": 74.32
+    }
+  },
+  {
+    "id": "1795025018419-r9xrye",
+    "timestamp": "2026-11-10T18:26:18.366899+00:00",
+    "received_at": "2026-11-18T18:03:38.419Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.024124300107359886,
+      "east_m": -0.005115076899528503,
+      "down_m": -0.6335083246231079
+    },
+    "readings": {
+      "methane_ppm": 1579.23,
+      "carbon_monoxide_ppm": 17.56,
+      "temperature_c": 37.01,
+      "humidity_percent": 78.23
+    }
+  },
+  {
+    "id": "1795025018311-5dxyco",
+    "timestamp": "2026-11-10T18:26:18.227169+00:00",
+    "received_at": "2026-11-18T18:03:38.311Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.025500740855932236,
+      "east_m": -0.0032259561121463776,
+      "down_m": -0.6093430519104004
+    },
+    "readings": {
+      "methane_ppm": 1638.79,
+      "carbon_monoxide_ppm": 22.06,
+      "temperature_c": 34.69,
+      "humidity_percent": 70.08
+    }
+  },
+  {
+    "id": "1795025018202-rh5r6b",
+    "timestamp": "2026-11-10T18:26:18.107591+00:00",
+    "received_at": "2026-11-18T18:03:38.202Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026705095544457436,
+      "east_m": -0.0009191549615934491,
+      "down_m": -0.5899133682250977
+    },
+    "readings": {
+      "methane_ppm": 1637.6,
+      "carbon_monoxide_ppm": 17.87,
+      "temperature_c": 36.98,
+      "humidity_percent": 80.44
+    }
+  },
+  {
+    "id": "1795025018077-nv1hil",
+    "timestamp": "2026-11-10T18:26:17.968231+00:00",
+    "received_at": "2026-11-18T18:03:38.077Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027965759858489037,
+      "east_m": 0.002050065202638507,
+      "down_m": -0.5702942609786987
+    },
+    "readings": {
+      "methane_ppm": 2430.83,
+      "carbon_monoxide_ppm": 23.39,
+      "temperature_c": 35.9,
+      "humidity_percent": 81.87
+    }
+  },
+  {
+    "id": "1795025017945-3zgkkx",
+    "timestamp": "2026-11-10T18:26:17.843830+00:00",
+    "received_at": "2026-11-18T18:03:37.945Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02912219613790512,
+      "east_m": 0.0053672464564442635,
+      "down_m": -0.5511690378189087
+    },
+    "readings": {
+      "methane_ppm": 1735.78,
+      "carbon_monoxide_ppm": 24.95,
+      "temperature_c": 34.25,
+      "humidity_percent": 70.42
+    }
+  },
+  {
+    "id": "1795025017836-kjdl9e",
+    "timestamp": "2026-11-10T18:26:17.711334+00:00",
+    "received_at": "2026-11-18T18:03:37.836Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03025282733142376,
+      "east_m": 0.009043149650096893,
+      "down_m": -0.532096266746521
+    },
+    "readings": {
+      "methane_ppm": 1849.59,
+      "carbon_monoxide_ppm": 15.27,
+      "temperature_c": 32.32,
+      "humidity_percent": 77.53
+    }
+  },
+  {
+    "id": "1795025017727-we099t",
+    "timestamp": "2026-11-10T18:26:17.589352+00:00",
+    "received_at": "2026-11-18T18:03:37.727Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03129996359348297,
+      "east_m": 0.012922858819365501,
+      "down_m": -0.5130634307861328
+    },
+    "readings": {
+      "methane_ppm": 1937.47,
+      "carbon_monoxide_ppm": 24.46,
+      "temperature_c": 33.33,
+      "humidity_percent": 76.77
+    }
+  },
+  {
+    "id": "1795025017608-0aa502",
+    "timestamp": "2026-11-10T18:26:17.450575+00:00",
+    "received_at": "2026-11-18T18:03:37.608Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03242648392915726,
+      "east_m": 0.017940528690814972,
+      "down_m": -0.4893245995044708
+    },
+    "readings": {
+      "methane_ppm": 2263.12,
+      "carbon_monoxide_ppm": 17.73,
+      "temperature_c": 37.43,
+      "humidity_percent": 72.21
+    }
+  },
+  {
+    "id": "1795025017500-jlscb1",
+    "timestamp": "2026-11-10T18:26:17.330151+00:00",
+    "received_at": "2026-11-18T18:03:37.500Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03327019512653351,
+      "east_m": 0.022741572931408882,
+      "down_m": -0.4657045900821686
+    },
+    "readings": {
+      "methane_ppm": 1602.59,
+      "carbon_monoxide_ppm": 23.46,
+      "temperature_c": 37.11,
+      "humidity_percent": 74.28
+    }
+  },
+  {
+    "id": "1795025017390-c17com",
+    "timestamp": "2026-11-10T18:26:17.198949+00:00",
+    "received_at": "2026-11-18T18:03:37.390Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.033803485333919525,
+      "east_m": 0.026562822982668877,
+      "down_m": -0.4467225968837738
+    },
+    "readings": {
+      "methane_ppm": 1750,
+      "carbon_monoxide_ppm": 21.41,
+      "temperature_c": 37.24,
+      "humidity_percent": 78.32
+    }
+  },
+  {
+    "id": "1795025017279-xkrd4e",
+    "timestamp": "2026-11-10T18:26:17.061572+00:00",
+    "received_at": "2026-11-18T18:03:37.279Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03417092561721802,
+      "east_m": 0.03011135943233967,
+      "down_m": -0.4275157153606415
+    },
+    "readings": {
+      "methane_ppm": 2466.27,
+      "carbon_monoxide_ppm": 23.17,
+      "temperature_c": 36.81,
+      "humidity_percent": 72.08
+    }
+  },
+  {
+    "id": "1795025017168-y3bvye",
+    "timestamp": "2026-11-10T18:26:16.931238+00:00",
+    "received_at": "2026-11-18T18:03:37.168Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03443443402647972,
+      "east_m": 0.03327248618006706,
+      "down_m": -0.4080166518688202
+    },
+    "readings": {
+      "methane_ppm": 1961.68,
+      "carbon_monoxide_ppm": 17.82,
+      "temperature_c": 34.29,
+      "humidity_percent": 77.91
+    }
+  },
+  {
+    "id": "1795025017049-64jeg8",
+    "timestamp": "2026-11-10T18:26:16.811614+00:00",
+    "received_at": "2026-11-18T18:03:37.049Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03457317128777504,
+      "east_m": 0.03600175306200981,
+      "down_m": -0.3881339728832245
+    },
+    "readings": {
+      "methane_ppm": 2335.11,
+      "carbon_monoxide_ppm": 18.68,
+      "temperature_c": 37.68,
+      "humidity_percent": 84.77
+    }
+  },
+  {
+    "id": "1795025016922-fuzkoq",
+    "timestamp": "2026-11-10T18:26:16.669129+00:00",
+    "received_at": "2026-11-18T18:03:36.922Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03455923870205879,
+      "east_m": 0.0382876880466938,
+      "down_m": -0.36771801114082336
+    },
+    "readings": {
+      "methane_ppm": 2034.01,
+      "carbon_monoxide_ppm": 18.09,
+      "temperature_c": 36.85,
+      "humidity_percent": 77.04
+    }
+  },
+  {
+    "id": "1795025016813-703uq6",
+    "timestamp": "2026-11-10T18:26:16.549665+00:00",
+    "received_at": "2026-11-18T18:03:36.813Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.034456517547369,
+      "east_m": 0.0401766300201416,
+      "down_m": -0.34669050574302673
+    },
+    "readings": {
+      "methane_ppm": 1944.2,
+      "carbon_monoxide_ppm": 17.85,
+      "temperature_c": 36.49,
+      "humidity_percent": 76.73
+    }
+  },
+  {
+    "id": "1795025016706-17nq8x",
+    "timestamp": "2026-11-10T18:26:16.405717+00:00",
+    "received_at": "2026-11-18T18:03:36.706Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03422679379582405,
+      "east_m": 0.04161670058965683,
+      "down_m": -0.32499930262565613
+    },
+    "readings": {
+      "methane_ppm": 1937.67,
+      "carbon_monoxide_ppm": 19.11,
+      "temperature_c": 36.06,
+      "humidity_percent": 73.56
+    }
+  },
+  {
+    "id": "1795025016582-5yt9oo",
+    "timestamp": "2026-11-10T18:26:16.269411+00:00",
+    "received_at": "2026-11-18T18:03:36.582Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.033954814076423645,
+      "east_m": 0.04262709617614746,
+      "down_m": -0.3027195632457733
+    },
+    "readings": {
+      "methane_ppm": 2331.35,
+      "carbon_monoxide_ppm": 22.71,
+      "temperature_c": 36.85,
+      "humidity_percent": 72.48
+    }
+  },
+  {
+    "id": "1795025016476-0takym",
+    "timestamp": "2026-11-10T18:26:16.132361+00:00",
+    "received_at": "2026-11-18T18:03:36.476Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.033590398728847504,
+      "east_m": 0.043184585869312286,
+      "down_m": -0.28003397583961487
+    },
+    "readings": {
+      "methane_ppm": 2266.31,
+      "carbon_monoxide_ppm": 16.31,
+      "temperature_c": 34.26,
+      "humidity_percent": 72.43
+    }
+  },
+  {
+    "id": "1795025016368-94lpkd",
+    "timestamp": "2026-11-10T18:26:16.011750+00:00",
+    "received_at": "2026-11-18T18:03:36.368Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03314874693751335,
+      "east_m": 0.04331664368510246,
+      "down_m": -0.2571026086807251
+    },
+    "readings": {
+      "methane_ppm": 2335.12,
+      "carbon_monoxide_ppm": 23.84,
+      "temperature_c": 32.23,
+      "humidity_percent": 75.05
+    }
+  },
+  {
+    "id": "1795025016250-xsismh",
+    "timestamp": "2026-11-10T18:26:15.871182+00:00",
+    "received_at": "2026-11-18T18:03:36.250Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03240985423326492,
+      "east_m": 0.042882099747657776,
+      "down_m": -0.22846487164497375
+    },
+    "readings": {
+      "methane_ppm": 1577.17,
+      "carbon_monoxide_ppm": 23.44,
+      "temperature_c": 32.61,
+      "humidity_percent": 81.56
+    }
+  },
+  {
+    "id": "1795025016133-mf71cc",
+    "timestamp": "2026-11-10T18:26:15.749124+00:00",
+    "received_at": "2026-11-18T18:03:36.133Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03173121437430382,
+      "east_m": 0.04214181751012802,
+      "down_m": -0.20584234595298767
+    },
+    "readings": {
+      "methane_ppm": 2447.67,
+      "carbon_monoxide_ppm": 19.86,
+      "temperature_c": 33.36,
+      "humidity_percent": 72.06
+    }
+  },
+  {
+    "id": "1795025016016-kbhn3k",
+    "timestamp": "2026-11-10T18:26:15.609134+00:00",
+    "received_at": "2026-11-18T18:03:36.016Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.030985137447714806,
+      "east_m": 0.04103563725948334,
+      "down_m": -0.18370851874351501
+    },
+    "readings": {
+      "methane_ppm": 1861.83,
+      "carbon_monoxide_ppm": 18.63,
+      "temperature_c": 33.08,
+      "humidity_percent": 73.21
+    }
+  },
+  {
+    "id": "1795025015908-8acjq0",
+    "timestamp": "2026-11-10T18:26:15.487332+00:00",
+    "received_at": "2026-11-18T18:03:35.908Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03021678701043129,
+      "east_m": 0.039637014269828796,
+      "down_m": -0.1621972620487213
+    },
+    "readings": {
+      "methane_ppm": 2185.41,
+      "carbon_monoxide_ppm": 20.26,
+      "temperature_c": 35.88,
+      "humidity_percent": 76.35
+    }
+  },
+  {
+    "id": "1795025015800-vopnh6",
+    "timestamp": "2026-11-10T18:26:15.342370+00:00",
+    "received_at": "2026-11-18T18:03:35.800Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02948584035038948,
+      "east_m": 0.038026679307222366,
+      "down_m": -0.14163848757743835
+    },
+    "readings": {
+      "methane_ppm": 2313.18,
+      "carbon_monoxide_ppm": 21.7,
+      "temperature_c": 36.97,
+      "humidity_percent": 81.08
+    }
+  },
+  {
+    "id": "1795025015667-stvz5i",
+    "timestamp": "2026-11-10T18:26:15.213527+00:00",
+    "received_at": "2026-11-18T18:03:35.667Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.028793463483452797,
+      "east_m": 0.03628896549344063,
+      "down_m": -0.12204831838607788
+    },
+    "readings": {
+      "methane_ppm": 2438,
+      "carbon_monoxide_ppm": 18.1,
+      "temperature_c": 34.26,
+      "humidity_percent": 81.87
+    }
+  },
+  {
+    "id": "1795025015543-hxa9ea",
+    "timestamp": "2026-11-10T18:26:15.053784+00:00",
+    "received_at": "2026-11-18T18:03:35.543Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02800588868558407,
+      "east_m": 0.03394588455557823,
+      "down_m": -0.09896713495254517
+    },
+    "readings": {
+      "methane_ppm": 2467.7,
+      "carbon_monoxide_ppm": 21.98,
+      "temperature_c": 34.35,
+      "humidity_percent": 78.93
+    }
+  },
+  {
+    "id": "1795025015420-ioxzvy",
+    "timestamp": "2026-11-10T18:26:14.906521+00:00",
+    "received_at": "2026-11-18T18:03:35.420Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027481289580464363,
+      "east_m": 0.03193327784538269,
+      "down_m": -0.08165562152862549
+    },
+    "readings": {
+      "methane_ppm": 1833.36,
+      "carbon_monoxide_ppm": 20.83,
+      "temperature_c": 32.85,
+      "humidity_percent": 75.25
+    }
+  },
+  {
+    "id": "1795025015309-5mm9ki",
+    "timestamp": "2026-11-10T18:26:14.767607+00:00",
+    "received_at": "2026-11-18T18:03:35.309Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02704215794801712,
+      "east_m": 0.0298601184040308,
+      "down_m": -0.06538340449333191
+    },
+    "readings": {
+      "methane_ppm": 2223.73,
+      "carbon_monoxide_ppm": 21.57,
+      "temperature_c": 37.44,
+      "humidity_percent": 83.1
+    }
+  },
+  {
+    "id": "1795025015188-jwah1f",
+    "timestamp": "2026-11-10T18:26:14.596887+00:00",
+    "received_at": "2026-11-18T18:03:35.188Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026697007939219475,
+      "east_m": 0.027723275125026703,
+      "down_m": -0.050114333629608154
+    },
+    "readings": {
+      "methane_ppm": 1565.91,
+      "carbon_monoxide_ppm": 15.95,
+      "temperature_c": 36.07,
+      "humidity_percent": 74.26
+    }
+  },
+  {
+    "id": "1795025015079-d981p5",
+    "timestamp": "2026-11-10T18:26:14.428045+00:00",
+    "received_at": "2026-11-18T18:03:35.079Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.0264369398355484,
+      "east_m": 0.02555028907954693,
+      "down_m": -0.03584107756614685
+    },
+    "readings": {
+      "methane_ppm": 1838.37,
+      "carbon_monoxide_ppm": 20.98,
+      "temperature_c": 36.74,
+      "humidity_percent": 79.71
+    }
+  },
+  {
+    "id": "1795025014969-rqiyf2",
+    "timestamp": "2026-11-10T18:26:14.248170+00:00",
+    "received_at": "2026-11-18T18:03:34.969Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026272248476743698,
+      "east_m": 0.0233655646443367,
+      "down_m": -0.022478938102722168
+    },
+    "readings": {
+      "methane_ppm": 1658.75,
+      "carbon_monoxide_ppm": 18.73,
+      "temperature_c": 33.7,
+      "humidity_percent": 76.13
+    }
+  },
+  {
+    "id": "1795025014861-7wo131",
+    "timestamp": "2026-11-10T18:26:13.969043+00:00",
+    "received_at": "2026-11-18T18:03:34.861Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026201806962490082,
+      "east_m": 0.021197428926825523,
+      "down_m": -0.010133475065231323
+    },
+    "readings": {
+      "methane_ppm": 1747.74,
+      "carbon_monoxide_ppm": 19.38,
+      "temperature_c": 34.64,
+      "humidity_percent": 77.84
+    }
+  },
+  {
+    "id": "1795025014753-rpu0me",
+    "timestamp": "2026-11-10T18:26:13.904799+00:00",
+    "received_at": "2026-11-18T18:03:34.753Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026233315467834473,
+      "east_m": 0.018555812537670135,
+      "down_m": 0.0036687105894088745
+    },
+    "readings": {
+      "methane_ppm": 1843.44,
+      "carbon_monoxide_ppm": 22.14,
+      "temperature_c": 35.03,
+      "humidity_percent": 72.59
+    }
+  },
+  {
+    "id": "1795025014645-49tlpb",
+    "timestamp": "2026-11-10T18:26:09.459202+00:00",
+    "received_at": "2026-11-18T18:03:34.645Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026293765753507614,
+      "east_m": 0.016552861779928207,
+      "down_m": 0.013357222080230713
+    },
+    "readings": {
+      "methane_ppm": 1650.86,
+      "carbon_monoxide_ppm": 15.62,
+      "temperature_c": 32.62,
+      "humidity_percent": 83.49
+    }
+  },
+  {
+    "id": "1795025014539-l7prdi",
+    "timestamp": "2026-11-10T18:26:09.131271+00:00",
+    "received_at": "2026-11-18T18:03:34.539Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026408113539218903,
+      "east_m": 0.014639349654316902,
+      "down_m": 0.022067785263061523
+    },
+    "readings": {
+      "methane_ppm": 2309.82,
+      "carbon_monoxide_ppm": 21.52,
+      "temperature_c": 33.93,
+      "humidity_percent": 77.13
+    }
+  },
+  {
+    "id": "1795025014431-r2gpcv",
+    "timestamp": "2026-11-10T18:26:08.931890+00:00",
+    "received_at": "2026-11-18T18:03:34.431Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026536228135228157,
+      "east_m": 0.012801089324057102,
+      "down_m": 0.029784351587295532
+    },
+    "readings": {
+      "methane_ppm": 2054.32,
+      "carbon_monoxide_ppm": 22.92,
+      "temperature_c": 37.38,
+      "humidity_percent": 76.75
+    }
+  },
+  {
+    "id": "1795025014307-fsyn6e",
+    "timestamp": "2026-11-10T18:26:08.887524+00:00",
+    "received_at": "2026-11-18T18:03:34.307Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026652798056602478,
+      "east_m": 0.011051665991544724,
+      "down_m": 0.03654298186302185
+    },
+    "readings": {
+      "methane_ppm": 2355.29,
+      "carbon_monoxide_ppm": 21.15,
+      "temperature_c": 35.04,
+      "humidity_percent": 76.94
+    }
+  },
+  {
+    "id": "1795025014201-guejiy",
+    "timestamp": "2026-11-10T18:26:08.561878+00:00",
+    "received_at": "2026-11-18T18:03:34.201Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02676001749932766,
+      "east_m": 0.009390807710587978,
+      "down_m": 0.04238280653953552
+    },
+    "readings": {
+      "methane_ppm": 1556.89,
+      "carbon_monoxide_ppm": 23.32,
+      "temperature_c": 32.46,
+      "humidity_percent": 82.96
+    }
+  },
+  {
+    "id": "1795025014093-jo93fv",
+    "timestamp": "2026-11-10T18:26:08.396041+00:00",
+    "received_at": "2026-11-18T18:03:34.093Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026946283876895905,
+      "east_m": 0.007404503412544727,
+      "down_m": 0.04837501049041748
+    },
+    "readings": {
+      "methane_ppm": 1556.17,
+      "carbon_monoxide_ppm": 20.07,
+      "temperature_c": 33.86,
+      "humidity_percent": 76.78
+    }
+  },
+  {
+    "id": "1795025013973-cjbxbi",
+    "timestamp": "2026-11-10T18:26:08.213482+00:00",
+    "received_at": "2026-11-18T18:03:33.973Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02710050716996193,
+      "east_m": 0.0062677594833076,
+      "down_m": 0.05128127336502075
+    },
+    "readings": {
+      "methane_ppm": 1568.29,
+      "carbon_monoxide_ppm": 19.42,
+      "temperature_c": 33.82,
+      "humidity_percent": 74.12
+    }
+  },
+  {
+    "id": "1795025013863-0klry6",
+    "timestamp": "2026-11-10T18:26:07.983179+00:00",
+    "received_at": "2026-11-18T18:03:33.863Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02743903547525406,
+      "east_m": 0.004540117923170328,
+      "down_m": 0.055103108286857605
+    },
+    "readings": {
+      "methane_ppm": 2124.52,
+      "carbon_monoxide_ppm": 23.64,
+      "temperature_c": 35.76,
+      "humidity_percent": 72.26
+    }
+  },
+  {
+    "id": "1795025013754-ndsrzk",
+    "timestamp": "2026-11-10T18:26:07.796714+00:00",
+    "received_at": "2026-11-18T18:03:33.754Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02777973935008049,
+      "east_m": 0.0033073979429900646,
+      "down_m": 0.057344287633895874
+    },
+    "readings": {
+      "methane_ppm": 1948.91,
+      "carbon_monoxide_ppm": 24.24,
+      "temperature_c": 35.39,
+      "humidity_percent": 79.53
+    }
+  },
+  {
+    "id": "1795025013645-itfwyu",
+    "timestamp": "2026-11-10T18:26:07.624596+00:00",
+    "received_at": "2026-11-18T18:03:33.645Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02808346599340439,
+      "east_m": 0.002449135994538665,
+      "down_m": 0.0586429238319397
+    },
+    "readings": {
+      "methane_ppm": 2272.85,
+      "carbon_monoxide_ppm": 19.94,
+      "temperature_c": 36.53,
+      "humidity_percent": 81.4
+    }
+  },
+  {
+    "id": "1795025013536-701jyf",
+    "timestamp": "2026-11-10T18:26:07.426845+00:00",
+    "received_at": "2026-11-18T18:03:33.536Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.0287318155169487,
+      "east_m": 0.001184258726425469,
+      "down_m": 0.060166552662849426
+    },
+    "readings": {
+      "methane_ppm": 2102.4,
+      "carbon_monoxide_ppm": 22.6,
+      "temperature_c": 35.93,
+      "humidity_percent": 72.66
+    }
+  },
+  {
+    "id": "1795025013407-6o8g0o",
+    "timestamp": "2026-11-10T18:26:07.259006+00:00",
+    "received_at": "2026-11-18T18:03:33.407Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.029378198087215424,
+      "east_m": 0.0002936570963356644,
+      "down_m": 0.06113971769809723
+    },
+    "readings": {
+      "methane_ppm": 2315.04,
+      "carbon_monoxide_ppm": 17.36,
+      "temperature_c": 32.88,
+      "humidity_percent": 72.96
+    }
+  },
+  {
+    "id": "1795025013286-ojaw1r",
+    "timestamp": "2026-11-10T18:26:07.132406+00:00",
+    "received_at": "2026-11-18T18:03:33.286Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.029889293015003204,
+      "east_m": -0.00029966255533508956,
+      "down_m": 0.061283454298973083
+    },
+    "readings": {
+      "methane_ppm": 2405.92,
+      "carbon_monoxide_ppm": 18.49,
+      "temperature_c": 36.36,
+      "humidity_percent": 82.28
+    }
+  },
+  {
+    "id": "1795025013179-t68j7a",
+    "timestamp": "2026-11-10T18:26:06.939331+00:00",
+    "received_at": "2026-11-18T18:03:33.179Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.0303984172642231,
+      "east_m": -0.0007766598137095571,
+      "down_m": 0.06129841506481171
+    },
+    "readings": {
+      "methane_ppm": 1668.13,
+      "carbon_monoxide_ppm": 20.1,
+      "temperature_c": 32.68,
+      "humidity_percent": 77.65
+    }
+  },
+  {
+    "id": "1795025013055-vinyzy",
+    "timestamp": "2026-11-10T18:26:06.790901+00:00",
+    "received_at": "2026-11-18T18:03:33.055Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03087932989001274,
+      "east_m": -0.0010589176090434194,
+      "down_m": 0.06131967902183533
+    },
+    "readings": {
+      "methane_ppm": 1895.77,
+      "carbon_monoxide_ppm": 18.1,
+      "temperature_c": 34.04,
+      "humidity_percent": 75
+    }
+  },
+  {
+    "id": "1795025012934-3xq5xy",
+    "timestamp": "2026-11-10T18:26:06.623673+00:00",
+    "received_at": "2026-11-18T18:03:32.934Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03131625056266785,
+      "east_m": -0.001187945599667728,
+      "down_m": 0.061369314789772034
+    },
+    "readings": {
+      "methane_ppm": 2344.48,
+      "carbon_monoxide_ppm": 17.43,
+      "temperature_c": 35.53,
+      "humidity_percent": 77.86
+    }
+  },
+  {
+    "id": "1795025012812-ut5hhf",
+    "timestamp": "2026-11-10T18:26:06.449923+00:00",
+    "received_at": "2026-11-18T18:03:32.812Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03180563077330589,
+      "east_m": -0.001196972094476223,
+      "down_m": 0.06104658544063568
+    },
+    "readings": {
+      "methane_ppm": 2118.13,
+      "carbon_monoxide_ppm": 23.32,
+      "temperature_c": 37.52,
+      "humidity_percent": 71.32
+    }
+  },
+  {
+    "id": "1795025012705-4ummu9",
+    "timestamp": "2026-11-10T18:26:06.292392+00:00",
+    "received_at": "2026-11-18T18:03:32.705Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03224610537290573,
+      "east_m": -0.0011375411413609982,
+      "down_m": 0.061278194189071655
+    },
+    "readings": {
+      "methane_ppm": 1615.17,
+      "carbon_monoxide_ppm": 15.21,
+      "temperature_c": 33.95,
+      "humidity_percent": 82.02
+    }
+  },
+  {
+    "id": "1795025012597-zg43sf",
+    "timestamp": "2026-11-10T18:26:06.127709+00:00",
+    "received_at": "2026-11-18T18:03:32.597Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.032653503119945526,
+      "east_m": -0.0009833407821133733,
+      "down_m": 0.06169109046459198
+    },
+    "readings": {
+      "methane_ppm": 2075.76,
+      "carbon_monoxide_ppm": 20.73,
+      "temperature_c": 36.26,
+      "humidity_percent": 76.27
+    }
+  },
+  {
+    "id": "1795025012490-82lto5",
+    "timestamp": "2026-11-10T18:26:05.924306+00:00",
+    "received_at": "2026-11-18T18:03:32.490Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03298741951584816,
+      "east_m": -0.0007958543719723821,
+      "down_m": 0.062082841992378235
+    },
+    "readings": {
+      "methane_ppm": 1542.3,
+      "carbon_monoxide_ppm": 15.19,
+      "temperature_c": 37.53,
+      "humidity_percent": 82.93
+    }
+  },
+  {
+    "id": "1795025012371-jprtc4",
+    "timestamp": "2026-11-10T18:26:05.778379+00:00",
+    "received_at": "2026-11-18T18:03:32.371Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03325675427913666,
+      "east_m": -0.0005658000009134412,
+      "down_m": 0.06242704391479492
+    },
+    "readings": {
+      "methane_ppm": 2333.35,
+      "carbon_monoxide_ppm": 23.06,
+      "temperature_c": 32.43,
+      "humidity_percent": 82.93
+    }
+  },
+  {
+    "id": "1795025012249-v950lc",
+    "timestamp": "2026-11-10T18:26:05.603395+00:00",
+    "received_at": "2026-11-18T18:03:32.249Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.033492542803287506,
+      "east_m": -0.0002862721448764205,
+      "down_m": 0.06269817054271698
+    },
+    "readings": {
+      "methane_ppm": 1675.69,
+      "carbon_monoxide_ppm": 18.8,
+      "temperature_c": 36.22,
+      "humidity_percent": 77.5
+    }
+  },
+  {
+    "id": "1795025012124-e2qp7u",
+    "timestamp": "2026-11-10T18:26:05.427577+00:00",
+    "received_at": "2026-11-18T18:03:32.124Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.0337129607796669,
+      "east_m": 0.00007384126365650445,
+      "down_m": 0.06301674246788025
+    },
+    "readings": {
+      "methane_ppm": 1755.52,
+      "carbon_monoxide_ppm": 18.28,
+      "temperature_c": 32.05,
+      "humidity_percent": 81.21
+    }
+  },
+  {
+    "id": "1795025012000-0jm8ow",
+    "timestamp": "2026-11-10T18:26:05.229703+00:00",
+    "received_at": "2026-11-18T18:03:32.000Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 0.996667,
+    "position_ned": {
+      "north_m": 0.0337393656373024,
+      "east_m": 0.0002146689803339541,
+      "down_m": 0.0631125420331955
+    },
+    "readings": {
+      "methane_ppm": 1507.69,
+      "carbon_monoxide_ppm": 18.01,
+      "temperature_c": 33.27,
+      "humidity_percent": 72.06
+    }
+  },
+  {
+    "id": "1795025011864-3hfxlk",
+    "timestamp": "2026-11-10T18:26:05.071768+00:00",
+    "received_at": "2026-11-18T18:03:31.864Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03376459330320358,
+      "east_m": 0.0005153212114237249,
+      "down_m": 0.06332199275493622
+    },
+    "readings": {
+      "methane_ppm": 2167.13,
+      "carbon_monoxide_ppm": 15.45,
+      "temperature_c": 34.37,
+      "humidity_percent": 78.99
+    }
+  },
+  {
+    "id": "1795025011757-24ju1r",
+    "timestamp": "2026-11-10T18:26:04.919375+00:00",
+    "received_at": "2026-11-18T18:03:31.757Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03375621885061264,
+      "east_m": 0.0008533765794709325,
+      "down_m": 0.06358082592487335
+    },
+    "readings": {
+      "methane_ppm": 1929.91,
+      "carbon_monoxide_ppm": 17.83,
+      "temperature_c": 36.07,
+      "humidity_percent": 77.3
+    }
+  },
+  {
+    "id": "1795025011647-85caby",
+    "timestamp": "2026-11-10T18:26:04.724825+00:00",
+    "received_at": "2026-11-18T18:03:31.647Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03367418050765991,
+      "east_m": 0.001376975211314857,
+      "down_m": 0.06390634179115295
+    },
+    "readings": {
+      "methane_ppm": 1942.04,
+      "carbon_monoxide_ppm": 17.73,
+      "temperature_c": 36.53,
+      "humidity_percent": 71.71
+    }
+  },
+  {
+    "id": "1795025011524-yjnad4",
+    "timestamp": "2026-11-10T18:26:04.556195+00:00",
+    "received_at": "2026-11-18T18:03:31.524Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03353719785809517,
+      "east_m": 0.001881360774859786,
+      "down_m": 0.06418707966804504
+    },
+    "readings": {
+      "methane_ppm": 2173.97,
+      "carbon_monoxide_ppm": 17.72,
+      "temperature_c": 35.97,
+      "humidity_percent": 77.28
+    }
+  },
+  {
+    "id": "1795025011405-gv8823",
+    "timestamp": "2026-11-10T18:26:04.390326+00:00",
+    "received_at": "2026-11-18T18:03:31.405Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.033343952149152756,
+      "east_m": 0.002435284201055765,
+      "down_m": 0.06447461247444153
+    },
+    "readings": {
+      "methane_ppm": 1584.96,
+      "carbon_monoxide_ppm": 15.53,
+      "temperature_c": 32.94,
+      "humidity_percent": 79.27
+    }
+  },
+  {
+    "id": "1795025011297-ym010w",
+    "timestamp": "2026-11-10T18:26:04.240514+00:00",
+    "received_at": "2026-11-18T18:03:31.297Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.033101171255111694,
+      "east_m": 0.0030421975534409285,
+      "down_m": 0.06474408507347107
+    },
+    "readings": {
+      "methane_ppm": 1870.05,
+      "carbon_monoxide_ppm": 22.22,
+      "temperature_c": 36.66,
+      "humidity_percent": 78.51
+    }
+  },
+  {
+    "id": "1795025011191-rzmnq4",
+    "timestamp": "2026-11-10T18:26:04.239468+00:00",
+    "received_at": "2026-11-18T18:03:31.191Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03273148089647293,
+      "east_m": 0.003909839317202568,
+      "down_m": 0.06504012644290924
+    },
+    "readings": {
+      "methane_ppm": 2246.11,
+      "carbon_monoxide_ppm": 17.15,
+      "temperature_c": 34.52,
+      "humidity_percent": 75.11
+    }
+  },
+  {
+    "id": "1795025011082-qhj3rw",
+    "timestamp": "2026-11-10T18:26:03.906059+00:00",
+    "received_at": "2026-11-18T18:03:31.082Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03247258439660072,
+      "east_m": 0.004511013627052307,
+      "down_m": 0.06525333225727081
+    },
+    "readings": {
+      "methane_ppm": 1900.78,
+      "carbon_monoxide_ppm": 16.42,
+      "temperature_c": 35.8,
+      "humidity_percent": 70.46
+    }
+  },
+  {
+    "id": "1795025010957-9ejjue",
+    "timestamp": "2026-11-10T18:26:03.728012+00:00",
+    "received_at": "2026-11-18T18:03:30.957Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03202582150697708,
+      "east_m": 0.005548358429223299,
+      "down_m": 0.06545321643352509
+    },
+    "readings": {
+      "methane_ppm": 1839.82,
+      "carbon_monoxide_ppm": 15.06,
+      "temperature_c": 37.22,
+      "humidity_percent": 78.49
+    }
+  },
+  {
+    "id": "1795025010849-4smtra",
+    "timestamp": "2026-11-10T18:26:03.552817+00:00",
+    "received_at": "2026-11-18T18:03:30.849Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03174639865756035,
+      "east_m": 0.006188846193253994,
+      "down_m": 0.06553786993026733
+    },
+    "readings": {
+      "methane_ppm": 1767.45,
+      "carbon_monoxide_ppm": 16.8,
+      "temperature_c": 36.22,
+      "humidity_percent": 74.63
+    }
+  },
+  {
+    "id": "1795025010732-k7wicm",
+    "timestamp": "2026-11-10T18:26:03.372188+00:00",
+    "received_at": "2026-11-18T18:03:30.733Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03125637397170067,
+      "east_m": 0.007268428336828947,
+      "down_m": 0.06576313078403473
+    },
+    "readings": {
+      "methane_ppm": 2142.7,
+      "carbon_monoxide_ppm": 15.26,
+      "temperature_c": 37.57,
+      "humidity_percent": 82.44
+    }
+  },
+  {
+    "id": "1795025010624-qhrml9",
+    "timestamp": "2026-11-10T18:26:03.203232+00:00",
+    "received_at": "2026-11-18T18:03:30.624Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03086269274353981,
+      "east_m": 0.008089964278042316,
+      "down_m": 0.0659184604883194
+    },
+    "readings": {
+      "methane_ppm": 2345.16,
+      "carbon_monoxide_ppm": 24.75,
+      "temperature_c": 36.91,
+      "humidity_percent": 79.2
+    }
+  },
+  {
+    "id": "1795025010516-ymdwfr",
+    "timestamp": "2026-11-10T18:26:03.020853+00:00",
+    "received_at": "2026-11-18T18:03:30.516Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.03046254999935627,
+      "east_m": 0.00886724516749382,
+      "down_m": 0.06583070755004883
+    },
+    "readings": {
+      "methane_ppm": 1867.56,
+      "carbon_monoxide_ppm": 22.63,
+      "temperature_c": 35.44,
+      "humidity_percent": 82.11
+    }
+  },
+  {
+    "id": "1795025010384-hzpdxn",
+    "timestamp": "2026-11-10T18:26:02.857515+00:00",
+    "received_at": "2026-11-18T18:03:30.384Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.030019346624612808,
+      "east_m": 0.009792719967663288,
+      "down_m": 0.06591172516345978
+    },
+    "readings": {
+      "methane_ppm": 2156.74,
+      "carbon_monoxide_ppm": 17.24,
+      "temperature_c": 32.65,
+      "humidity_percent": 82.68
+    }
+  },
+  {
+    "id": "1795025010269-9rsj0q",
+    "timestamp": "2026-11-10T18:26:02.725623+00:00",
+    "received_at": "2026-11-18T18:03:30.269Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02969472110271454,
+      "east_m": 0.010465864092111588,
+      "down_m": 0.06591667234897614
+    },
+    "readings": {
+      "methane_ppm": 2100.41,
+      "carbon_monoxide_ppm": 18.52,
+      "temperature_c": 35.47,
+      "humidity_percent": 73.19
+    }
+  },
+  {
+    "id": "1795025010158-wu0pha",
+    "timestamp": "2026-11-10T18:26:02.529908+00:00",
+    "received_at": "2026-11-18T18:03:30.158Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.029354454949498177,
+      "east_m": 0.01114451140165329,
+      "down_m": 0.06585024297237396
+    },
+    "readings": {
+      "methane_ppm": 2250.28,
+      "carbon_monoxide_ppm": 23.68,
+      "temperature_c": 36.33,
+      "humidity_percent": 84.53
+    }
+  },
+  {
+    "id": "1795025010051-c3sy44",
+    "timestamp": "2026-11-10T18:26:02.357222+00:00",
+    "received_at": "2026-11-18T18:03:30.051Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02901536412537098,
+      "east_m": 0.011803877539932728,
+      "down_m": 0.06577649712562561
+    },
+    "readings": {
+      "methane_ppm": 1829.65,
+      "carbon_monoxide_ppm": 16.22,
+      "temperature_c": 34.12,
+      "humidity_percent": 79.98
+    }
+  },
+  {
+    "id": "1795025009927-t70mp9",
+    "timestamp": "2026-11-10T18:26:02.200480+00:00",
+    "received_at": "2026-11-18T18:03:29.927Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.028703689575195312,
+      "east_m": 0.012423761188983917,
+      "down_m": 0.06570319831371307
+    },
+    "readings": {
+      "methane_ppm": 2311.77,
+      "carbon_monoxide_ppm": 20.56,
+      "temperature_c": 35.52,
+      "humidity_percent": 78.42
+    }
+  },
+  {
+    "id": "1795025009802-ynt27i",
+    "timestamp": "2026-11-10T18:26:02.033385+00:00",
+    "received_at": "2026-11-18T18:03:29.802Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.028426166623830795,
+      "east_m": 0.013025127351284027,
+      "down_m": 0.06563474237918854
+    },
+    "readings": {
+      "methane_ppm": 2331.77,
+      "carbon_monoxide_ppm": 15.93,
+      "temperature_c": 32.58,
+      "humidity_percent": 81.08
+    }
+  },
+  {
+    "id": "1795025009690-rungln",
+    "timestamp": "2026-11-10T18:26:01.864508+00:00",
+    "received_at": "2026-11-18T18:03:29.690Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02818339504301548,
+      "east_m": 0.01359480619430542,
+      "down_m": 0.0655803233385086
+    },
+    "readings": {
+      "methane_ppm": 1874.3,
+      "carbon_monoxide_ppm": 16.53,
+      "temperature_c": 37.54,
+      "humidity_percent": 71.01
+    }
+  },
+  {
+    "id": "1795025009562-gex3ag",
+    "timestamp": "2026-11-10T18:26:01.696852+00:00",
+    "received_at": "2026-11-18T18:03:29.562Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027950026094913483,
+      "east_m": 0.014111291617155075,
+      "down_m": 0.06559251248836517
+    },
+    "readings": {
+      "methane_ppm": 1915.99,
+      "carbon_monoxide_ppm": 15.95,
+      "temperature_c": 34.56,
+      "humidity_percent": 79.98
+    }
+  },
+  {
+    "id": "1795025009434-a9sc5p",
+    "timestamp": "2026-11-10T18:26:01.541296+00:00",
+    "received_at": "2026-11-18T18:03:29.434Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02772512659430504,
+      "east_m": 0.014633952639997005,
+      "down_m": 0.0657736212015152
+    },
+    "readings": {
+      "methane_ppm": 1951.55,
+      "carbon_monoxide_ppm": 17.28,
+      "temperature_c": 34.03,
+      "humidity_percent": 76.8
+    }
+  },
+  {
+    "id": "1795025009315-mfnbtt",
+    "timestamp": "2026-11-10T18:26:01.346156+00:00",
+    "received_at": "2026-11-18T18:03:29.315Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027468008920550346,
+      "east_m": 0.015151231549680233,
+      "down_m": 0.06568340957164764
+    },
+    "readings": {
+      "methane_ppm": 2150.92,
+      "carbon_monoxide_ppm": 22.69,
+      "temperature_c": 36.33,
+      "humidity_percent": 73.23
+    }
+  },
+  {
+    "id": "1795025009183-xumqas",
+    "timestamp": "2026-11-10T18:26:01.179009+00:00",
+    "received_at": "2026-11-18T18:03:29.183Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027239324524998665,
+      "east_m": 0.015519835986196995,
+      "down_m": 0.06556227803230286
+    },
+    "readings": {
+      "methane_ppm": 2105.43,
+      "carbon_monoxide_ppm": 15.99,
+      "temperature_c": 36.21,
+      "humidity_percent": 82.79
+    }
+  },
+  {
+    "id": "1795025009063-8c9g6a",
+    "timestamp": "2026-11-10T18:26:01.001001+00:00",
+    "received_at": "2026-11-18T18:03:29.063Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027021706104278564,
+      "east_m": 0.015874704346060753,
+      "down_m": 0.06544104218482971
+    },
+    "readings": {
+      "methane_ppm": 1825.19,
+      "carbon_monoxide_ppm": 24.95,
+      "temperature_c": 35.18,
+      "humidity_percent": 76.81
+    }
+  },
+  {
+    "id": "1795025008956-8vorg9",
+    "timestamp": "2026-11-10T18:26:00.845821+00:00",
+    "received_at": "2026-11-18T18:03:28.956Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02683829702436924,
+      "east_m": 0.016259821131825447,
+      "down_m": 0.0654096007347107
+    },
+    "readings": {
+      "methane_ppm": 1565.68,
+      "carbon_monoxide_ppm": 17.75,
+      "temperature_c": 35.8,
+      "humidity_percent": 78.23
+    }
+  },
+  {
+    "id": "1795025008849-ce1w0l",
+    "timestamp": "2026-11-10T18:26:00.680764+00:00",
+    "received_at": "2026-11-18T18:03:28.849Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026747722178697586,
+      "east_m": 0.016696756705641747,
+      "down_m": 0.06545212864875793
+    },
+    "readings": {
+      "methane_ppm": 2409.7,
+      "carbon_monoxide_ppm": 15.73,
+      "temperature_c": 32.48,
+      "humidity_percent": 79.12
+    }
+  },
+  {
+    "id": "1795025008716-ms24ih",
+    "timestamp": "2026-11-10T18:26:00.501835+00:00",
+    "received_at": "2026-11-18T18:03:28.717Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026771439239382744,
+      "east_m": 0.017037328332662582,
+      "down_m": 0.06540316343307495
+    },
+    "readings": {
+      "methane_ppm": 1978.98,
+      "carbon_monoxide_ppm": 19.02,
+      "temperature_c": 36.12,
+      "humidity_percent": 77.35
+    }
+  },
+  {
+    "id": "1795025008599-y2lr81",
+    "timestamp": "2026-11-10T18:26:00.307737+00:00",
+    "received_at": "2026-11-18T18:03:28.599Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026872903108596802,
+      "east_m": 0.017595011740922928,
+      "down_m": 0.06532017886638641
+    },
+    "readings": {
+      "methane_ppm": 2021.45,
+      "carbon_monoxide_ppm": 19.58,
+      "temperature_c": 37.78,
+      "humidity_percent": 70.91
+    }
+  },
+  {
+    "id": "1795025008483-db4ig2",
+    "timestamp": "2026-11-10T18:26:00.148976+00:00",
+    "received_at": "2026-11-18T18:03:28.483Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02701764553785324,
+      "east_m": 0.01801636815071106,
+      "down_m": 0.06529052555561066
+    },
+    "readings": {
+      "methane_ppm": 2445.42,
+      "carbon_monoxide_ppm": 15.43,
+      "temperature_c": 36.7,
+      "humidity_percent": 83
+    }
+  },
+  {
+    "id": "1795025008357-vo174n",
+    "timestamp": "2026-11-10T18:25:59.976539+00:00",
+    "received_at": "2026-11-18T18:03:28.357Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027227146551012993,
+      "east_m": 0.01846660114824772,
+      "down_m": 0.06550335884094238
+    },
+    "readings": {
+      "methane_ppm": 2278.02,
+      "carbon_monoxide_ppm": 20.13,
+      "temperature_c": 32.65,
+      "humidity_percent": 77.56
+    }
+  },
+  {
+    "id": "1795025008237-rz1i7d",
+    "timestamp": "2026-11-10T18:25:59.812026+00:00",
+    "received_at": "2026-11-18T18:03:28.237Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027413077652454376,
+      "east_m": 0.01887517236173153,
+      "down_m": 0.06559856235980988
+    },
+    "readings": {
+      "methane_ppm": 2241.72,
+      "carbon_monoxide_ppm": 20.26,
+      "temperature_c": 36.47,
+      "humidity_percent": 77.14
+    }
+  },
+  {
+    "id": "1795025008115-nzhh3y",
+    "timestamp": "2026-11-10T18:25:59.613257+00:00",
+    "received_at": "2026-11-18T18:03:28.115Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02752014249563217,
+      "east_m": 0.019129015505313873,
+      "down_m": 0.06564904749393463
+    },
+    "readings": {
+      "methane_ppm": 1737.93,
+      "carbon_monoxide_ppm": 18.24,
+      "temperature_c": 33.05,
+      "humidity_percent": 70.79
+    }
+  },
+  {
+    "id": "1795025007990-iuthpr",
+    "timestamp": "2026-11-10T18:25:59.445523+00:00",
+    "received_at": "2026-11-18T18:03:27.990Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02768458053469658,
+      "east_m": 0.019482599571347237,
+      "down_m": 0.06591878831386566
+    },
+    "readings": {
+      "methane_ppm": 2161.06,
+      "carbon_monoxide_ppm": 15.26,
+      "temperature_c": 32.09,
+      "humidity_percent": 81.85
+    }
+  },
+  {
+    "id": "1795025007866-j6hy03",
+    "timestamp": "2026-11-10T18:25:59.280960+00:00",
+    "received_at": "2026-11-18T18:03:27.866Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02794116735458374,
+      "east_m": 0.019883472472429276,
+      "down_m": 0.06650881469249725
+    },
+    "readings": {
+      "methane_ppm": 1644.69,
+      "carbon_monoxide_ppm": 16.3,
+      "temperature_c": 33.5,
+      "humidity_percent": 72.62
+    }
+  },
+  {
+    "id": "1795025007756-cv5xks",
+    "timestamp": "2026-11-10T18:25:59.099400+00:00",
+    "received_at": "2026-11-18T18:03:27.756Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02807336486876011,
+      "east_m": 0.019978171214461327,
+      "down_m": 0.06654366850852966
+    },
+    "readings": {
+      "methane_ppm": 1647.55,
+      "carbon_monoxide_ppm": 24.01,
+      "temperature_c": 32.02,
+      "humidity_percent": 82.88
+    }
+  },
+  {
+    "id": "1795025007634-qawi1r",
+    "timestamp": "2026-11-10T18:25:58.900695+00:00",
+    "received_at": "2026-11-18T18:03:27.634Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02821763977408409,
+      "east_m": 0.020085345953702927,
+      "down_m": 0.06695500016212463
+    },
+    "readings": {
+      "methane_ppm": 1707.16,
+      "carbon_monoxide_ppm": 17.16,
+      "temperature_c": 37.22,
+      "humidity_percent": 74.93
+    }
+  },
+  {
+    "id": "1795025007524-5lhhuw",
+    "timestamp": "2026-11-10T18:25:58.729311+00:00",
+    "received_at": "2026-11-18T18:03:27.524Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02835525944828987,
+      "east_m": 0.020133398473262787,
+      "down_m": 0.06749635934829712
+    },
+    "readings": {
+      "methane_ppm": 1625.92,
+      "carbon_monoxide_ppm": 20.65,
+      "temperature_c": 32.41,
+      "humidity_percent": 81.48
+    }
+  },
+  {
+    "id": "1795025007398-7spnr6",
+    "timestamp": "2026-11-10T18:25:58.677985+00:00",
+    "received_at": "2026-11-18T18:03:27.398Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02837364189326763,
+      "east_m": 0.020137576386332512,
+      "down_m": 0.06776219606399536
+    },
+    "readings": {
+      "methane_ppm": 2097.15,
+      "carbon_monoxide_ppm": 15.21,
+      "temperature_c": 36.72,
+      "humidity_percent": 73.65
+    }
+  },
+  {
+    "id": "1795025007278-mxnsvl",
+    "timestamp": "2026-11-10T18:25:58.352598+00:00",
+    "received_at": "2026-11-18T18:03:27.278Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.028202073648571968,
+      "east_m": 0.02005353942513466,
+      "down_m": 0.06799957156181335
+    },
+    "readings": {
+      "methane_ppm": 2348.03,
+      "carbon_monoxide_ppm": 19.55,
+      "temperature_c": 35.98,
+      "humidity_percent": 79.63
+    }
+  },
+  {
+    "id": "1795025007168-oxugd5",
+    "timestamp": "2026-11-10T18:25:58.135543+00:00",
+    "received_at": "2026-11-18T18:03:27.168Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.028018293902277946,
+      "east_m": 0.020092349499464035,
+      "down_m": 0.0688757598400116
+    },
+    "readings": {
+      "methane_ppm": 1858.67,
+      "carbon_monoxide_ppm": 18.98,
+      "temperature_c": 33.14,
+      "humidity_percent": 71.83
+    }
+  },
+  {
+    "id": "1795025007059-zwsldi",
+    "timestamp": "2026-11-10T18:25:57.949602+00:00",
+    "received_at": "2026-11-18T18:03:27.059Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027819810435175896,
+      "east_m": 0.020070170983672142,
+      "down_m": 0.06919761002063751
+    },
+    "readings": {
+      "methane_ppm": 1599.35,
+      "carbon_monoxide_ppm": 21.86,
+      "temperature_c": 35.27,
+      "humidity_percent": 84.67
+    }
+  },
+  {
+    "id": "1795025006951-ipv9f6",
+    "timestamp": "2026-11-10T18:25:57.727673+00:00",
+    "received_at": "2026-11-18T18:03:26.951Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027596550062298775,
+      "east_m": 0.02004067227244377,
+      "down_m": 0.06956082582473755
+    },
+    "readings": {
+      "methane_ppm": 1870.53,
+      "carbon_monoxide_ppm": 19.43,
+      "temperature_c": 37.7,
+      "humidity_percent": 82.83
+    }
+  },
+  {
+    "id": "1795025006827-7bfu0q",
+    "timestamp": "2026-11-10T18:25:57.557702+00:00",
+    "received_at": "2026-11-18T18:03:26.827Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02733748033642769,
+      "east_m": 0.0199403315782547,
+      "down_m": 0.07006405293941498
+    },
+    "readings": {
+      "methane_ppm": 1989.35,
+      "carbon_monoxide_ppm": 19.08,
+      "temperature_c": 37.71,
+      "humidity_percent": 70.49
+    }
+  },
+  {
+    "id": "1795025006719-q9x0cq",
+    "timestamp": "2026-11-10T18:25:57.315368+00:00",
+    "received_at": "2026-11-18T18:03:26.719Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.027069326490163803,
+      "east_m": 0.019759656861424446,
+      "down_m": 0.07055974006652832
+    },
+    "readings": {
+      "methane_ppm": 2242.27,
+      "carbon_monoxide_ppm": 16.55,
+      "temperature_c": 34.49,
+      "humidity_percent": 71.49
+    }
+  },
+  {
+    "id": "1795025006612-83g8vr",
+    "timestamp": "2026-11-10T18:25:57.112272+00:00",
+    "received_at": "2026-11-18T18:03:26.612Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026792965829372406,
+      "east_m": 0.019469154998660088,
+      "down_m": 0.07103581726551056
+    },
+    "readings": {
+      "methane_ppm": 2170.49,
+      "carbon_monoxide_ppm": 22.43,
+      "temperature_c": 37.68,
+      "humidity_percent": 76.29
+    }
+  },
+  {
+    "id": "1795025006503-w81xxm",
+    "timestamp": "2026-11-10T18:25:56.923798+00:00",
+    "received_at": "2026-11-18T18:03:26.503Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026415180414915085,
+      "east_m": 0.019005708396434784,
+      "down_m": 0.07118839025497437
+    },
+    "readings": {
+      "methane_ppm": 1597.19,
+      "carbon_monoxide_ppm": 23.87,
+      "temperature_c": 32.81,
+      "humidity_percent": 76.8
+    }
+  },
+  {
+    "id": "1795025006395-kbz05w",
+    "timestamp": "2026-11-10T18:25:56.746701+00:00",
+    "received_at": "2026-11-18T18:03:26.395Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026245100423693657,
+      "east_m": 0.018809903413057327,
+      "down_m": 0.07149583101272583
+    },
+    "readings": {
+      "methane_ppm": 1639.78,
+      "carbon_monoxide_ppm": 24.46,
+      "temperature_c": 33.83,
+      "humidity_percent": 77.39
+    }
+  },
+  {
+    "id": "1795025006284-7gynpy",
+    "timestamp": "2026-11-10T18:25:56.587691+00:00",
+    "received_at": "2026-11-18T18:03:26.284Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.026053084060549736,
+      "east_m": 0.01853620447218418,
+      "down_m": 0.07186390459537506
+    },
+    "readings": {
+      "methane_ppm": 2323.86,
+      "carbon_monoxide_ppm": 24.09,
+      "temperature_c": 33.81,
+      "humidity_percent": 76.12
+    }
+  },
+  {
+    "id": "1795025006174-qoxwdd",
+    "timestamp": "2026-11-10T18:25:56.413154+00:00",
+    "received_at": "2026-11-18T18:03:26.174Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.025805754587054253,
+      "east_m": 0.01813850738108158,
+      "down_m": 0.07236948609352112
+    },
+    "readings": {
+      "methane_ppm": 2061.41,
+      "carbon_monoxide_ppm": 24.15,
+      "temperature_c": 33.33,
+      "humidity_percent": 70.95
+    }
+  },
+  {
+    "id": "1795025006063-48shqv",
+    "timestamp": "2026-11-10T18:25:56.232362+00:00",
+    "received_at": "2026-11-18T18:03:26.064Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02559887245297432,
+      "east_m": 0.0177701897919178,
+      "down_m": 0.07268540561199188
+    },
+    "readings": {
+      "methane_ppm": 1608.35,
+      "carbon_monoxide_ppm": 17.34,
+      "temperature_c": 32.15,
+      "humidity_percent": 83.26
+    }
+  },
+  {
+    "id": "1795025005952-2tfca6",
+    "timestamp": "2026-11-10T18:25:56.043063+00:00",
+    "received_at": "2026-11-18T18:03:25.952Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.025371495634317398,
+      "east_m": 0.017391107976436615,
+      "down_m": 0.07284031808376312
+    },
+    "readings": {
+      "methane_ppm": 2172.34,
+      "carbon_monoxide_ppm": 20.85,
+      "temperature_c": 36.93,
+      "humidity_percent": 84.1
+    }
+  },
+  {
+    "id": "1795025005841-0hbx8p",
+    "timestamp": "2026-11-10T18:25:55.845614+00:00",
+    "received_at": "2026-11-18T18:03:25.841Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02512037567794323,
+      "east_m": 0.017018774524331093,
+      "down_m": 0.07287880778312683
+    },
+    "readings": {
+      "methane_ppm": 1513.92,
+      "carbon_monoxide_ppm": 20.37,
+      "temperature_c": 34.73,
+      "humidity_percent": 80.09
+    }
+  },
+  {
+    "id": "1795025005721-7u3seg",
+    "timestamp": "2026-11-10T18:25:55.622644+00:00",
+    "received_at": "2026-11-18T18:03:25.721Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.024864623323082924,
+      "east_m": 0.01667473278939724,
+      "down_m": 0.07284733653068542
+    },
+    "readings": {
+      "methane_ppm": 2467.27,
+      "carbon_monoxide_ppm": 23.05,
+      "temperature_c": 34.19,
+      "humidity_percent": 81.86
+    }
+  },
+  {
+    "id": "1795025005612-qqxgbp",
+    "timestamp": "2026-11-10T18:25:55.436249+00:00",
+    "received_at": "2026-11-18T18:03:25.612Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02457321621477604,
+      "east_m": 0.016315605491399765,
+      "down_m": 0.07273662090301514
+    },
+    "readings": {
+      "methane_ppm": 2466.5,
+      "carbon_monoxide_ppm": 23.6,
+      "temperature_c": 36.35,
+      "humidity_percent": 84.7
+    }
+  },
+  {
+    "id": "1795025005492-qaldwo",
+    "timestamp": "2026-11-10T18:25:55.232225+00:00",
+    "received_at": "2026-11-18T18:03:25.492Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.024159405380487442,
+      "east_m": 0.015913227573037148,
+      "down_m": 0.0724390298128128
+    },
+    "readings": {
+      "methane_ppm": 1838.72,
+      "carbon_monoxide_ppm": 16.15,
+      "temperature_c": 37.78,
+      "humidity_percent": 72.11
+    }
+  },
+  {
+    "id": "1795025005384-xo53jk",
+    "timestamp": "2026-11-10T18:25:55.053884+00:00",
+    "received_at": "2026-11-18T18:03:25.384Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02383851818740368,
+      "east_m": 0.015602261759340763,
+      "down_m": 0.07216641306877136
+    },
+    "readings": {
+      "methane_ppm": 2324.69,
+      "carbon_monoxide_ppm": 19.82,
+      "temperature_c": 36.84,
+      "humidity_percent": 81.2
+    }
+  },
+  {
+    "id": "1795025005266-fc0x3v",
+    "timestamp": "2026-11-10T18:25:54.847152+00:00",
+    "received_at": "2026-11-18T18:03:25.266Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.023553472012281418,
+      "east_m": 0.015329900197684765,
+      "down_m": 0.07171954214572906
+    },
+    "readings": {
+      "methane_ppm": 2030.85,
+      "carbon_monoxide_ppm": 24.13,
+      "temperature_c": 36.98,
+      "humidity_percent": 73.85
+    }
+  },
+  {
+    "id": "1795025005160-3mjtj8",
+    "timestamp": "2026-11-10T18:25:54.652991+00:00",
+    "received_at": "2026-11-18T18:03:25.160Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02333858236670494,
+      "east_m": 0.01502293348312378,
+      "down_m": 0.07118375599384308
+    },
+    "readings": {
+      "methane_ppm": 1675.64,
+      "carbon_monoxide_ppm": 16.32,
+      "temperature_c": 35.24,
+      "humidity_percent": 84.57
+    }
+  },
+  {
+    "id": "1795025005052-k04ay5",
+    "timestamp": "2026-11-10T18:25:54.479180+00:00",
+    "received_at": "2026-11-18T18:03:25.052Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.023168275132775307,
+      "east_m": 0.014682545326650143,
+      "down_m": 0.07065872848033905
+    },
+    "readings": {
+      "methane_ppm": 2232.36,
+      "carbon_monoxide_ppm": 15.9,
+      "temperature_c": 33.77,
+      "humidity_percent": 81.21
+    }
+  },
+  {
+    "id": "1795025004945-2hk5b9",
+    "timestamp": "2026-11-10T18:25:54.321944+00:00",
+    "received_at": "2026-11-18T18:03:24.945Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.023021837696433067,
+      "east_m": 0.014373456127941608,
+      "down_m": 0.07014994323253632
+    },
+    "readings": {
+      "methane_ppm": 2146.34,
+      "carbon_monoxide_ppm": 18.09,
+      "temperature_c": 34.64,
+      "humidity_percent": 78.69
+    }
+  },
+  {
+    "id": "1795025004838-83lz3u",
+    "timestamp": "2026-11-10T18:25:54.127364+00:00",
+    "received_at": "2026-11-18T18:03:24.838Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022864297032356262,
+      "east_m": 0.013975138776004314,
+      "down_m": 0.0694589614868164
+    },
+    "readings": {
+      "methane_ppm": 2159.18,
+      "carbon_monoxide_ppm": 23.38,
+      "temperature_c": 35.77,
+      "humidity_percent": 83.55
+    }
+  },
+  {
+    "id": "1795025004730-5qn7na",
+    "timestamp": "2026-11-10T18:25:53.950621+00:00",
+    "received_at": "2026-11-18T18:03:24.730Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02277194894850254,
+      "east_m": 0.01360851339995861,
+      "down_m": 0.06886860728263855
+    },
+    "readings": {
+      "methane_ppm": 2136.62,
+      "carbon_monoxide_ppm": 21.21,
+      "temperature_c": 36.07,
+      "humidity_percent": 80.81
+    }
+  },
+  {
+    "id": "1795025004621-bob2fi",
+    "timestamp": "2026-11-10T18:25:53.769602+00:00",
+    "received_at": "2026-11-18T18:03:24.621Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02267979457974434,
+      "east_m": 0.01314283162355423,
+      "down_m": 0.06825178861618042
+    },
+    "readings": {
+      "methane_ppm": 1786.19,
+      "carbon_monoxide_ppm": 22.99,
+      "temperature_c": 35.64,
+      "humidity_percent": 75.28
+    }
+  },
+  {
+    "id": "1795025004514-jjskuz",
+    "timestamp": "2026-11-10T18:25:53.556836+00:00",
+    "received_at": "2026-11-18T18:03:24.514Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022592946887016296,
+      "east_m": 0.012606502510607243,
+      "down_m": 0.06767109036445618
+    },
+    "readings": {
+      "methane_ppm": 1549.04,
+      "carbon_monoxide_ppm": 21.06,
+      "temperature_c": 34.98,
+      "humidity_percent": 83.56
+    }
+  },
+  {
+    "id": "1795025004406-md9hcf",
+    "timestamp": "2026-11-10T18:25:53.406102+00:00",
+    "received_at": "2026-11-18T18:03:24.406Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022496994584798813,
+      "east_m": 0.01200017984956503,
+      "down_m": 0.06705494225025177
+    },
+    "readings": {
+      "methane_ppm": 1774.48,
+      "carbon_monoxide_ppm": 20.66,
+      "temperature_c": 36.11,
+      "humidity_percent": 81.17
+    }
+  },
+  {
+    "id": "1795025004297-kokexf",
+    "timestamp": "2026-11-10T18:25:53.246876+00:00",
+    "received_at": "2026-11-18T18:03:24.297Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022365059703588486,
+      "east_m": 0.011267341673374176,
+      "down_m": 0.06638683378696442
+    },
+    "readings": {
+      "methane_ppm": 2492.69,
+      "carbon_monoxide_ppm": 17.95,
+      "temperature_c": 37.87,
+      "humidity_percent": 79.87
+    }
+  },
+  {
+    "id": "1795025004192-bvle8s",
+    "timestamp": "2026-11-10T18:25:53.245792+00:00",
+    "received_at": "2026-11-18T18:03:24.192Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022191375494003296,
+      "east_m": 0.010281846858561039,
+      "down_m": 0.06552419066429138
+    },
+    "readings": {
+      "methane_ppm": 1983.21,
+      "carbon_monoxide_ppm": 17.37,
+      "temperature_c": 35.43,
+      "humidity_percent": 78.62
+    }
+  },
+  {
+    "id": "1795025004074-3jwjlp",
+    "timestamp": "2026-11-10T18:25:52.895461+00:00",
+    "received_at": "2026-11-18T18:03:24.074Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022094717249274254,
+      "east_m": 0.009492690674960613,
+      "down_m": 0.064853236079216
+    },
+    "readings": {
+      "methane_ppm": 1750.1,
+      "carbon_monoxide_ppm": 23.45,
+      "temperature_c": 33.2,
+      "humidity_percent": 75.77
+    }
+  },
+  {
+    "id": "1795025003967-cundkr",
+    "timestamp": "2026-11-10T18:25:52.725766+00:00",
+    "received_at": "2026-11-18T18:03:23.967Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.022041957825422287,
+      "east_m": 0.008714907802641392,
+      "down_m": 0.06430649757385254
+    },
+    "readings": {
+      "methane_ppm": 1845.57,
+      "carbon_monoxide_ppm": 20.88,
+      "temperature_c": 35.83,
+      "humidity_percent": 76.36
+    }
+  },
+  {
+    "id": "1795025003861-gs0xw9",
+    "timestamp": "2026-11-10T18:25:52.546836+00:00",
+    "received_at": "2026-11-18T18:03:23.861Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.021971900016069412,
+      "east_m": 0.007988284341990948,
+      "down_m": 0.06385934352874756
+    },
+    "readings": {
+      "methane_ppm": 2401.21,
+      "carbon_monoxide_ppm": 21.78,
+      "temperature_c": 32.95,
+      "humidity_percent": 76.63
+    }
+  },
+  {
+    "id": "1795025003754-njoqxn",
+    "timestamp": "2026-11-10T18:25:52.401237+00:00",
+    "received_at": "2026-11-18T18:03:23.754Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.021867211908102036,
+      "east_m": 0.007337184622883797,
+      "down_m": 0.06342686712741852
+    },
+    "readings": {
+      "methane_ppm": 1753.98,
+      "carbon_monoxide_ppm": 17.55,
+      "temperature_c": 32.06,
+      "humidity_percent": 82.07
+    }
+  },
+  {
+    "id": "1795025003623-242b1f",
+    "timestamp": "2026-11-10T18:25:52.206968+00:00",
+    "received_at": "2026-11-18T18:03:23.623Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.021721025928854942,
+      "east_m": 0.006744076497852802,
+      "down_m": 0.0631369948387146
+    },
+    "readings": {
+      "methane_ppm": 1740.83,
+      "carbon_monoxide_ppm": 24.13,
+      "temperature_c": 32.86,
+      "humidity_percent": 76.92
+    }
+  },
+  {
+    "id": "1795025003514-kpu02l",
+    "timestamp": "2026-11-10T18:25:51.937906+00:00",
+    "received_at": "2026-11-18T18:03:23.514Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02150820754468441,
+      "east_m": 0.0062527721747756,
+      "down_m": 0.06290313601493835
+    },
+    "readings": {
+      "methane_ppm": 1669.98,
+      "carbon_monoxide_ppm": 15.79,
+      "temperature_c": 37.23,
+      "humidity_percent": 79.3
+    }
+  },
+  {
+    "id": "1795025003404-upx4i4",
+    "timestamp": "2026-11-10T18:25:51.878177+00:00",
+    "received_at": "2026-11-18T18:03:23.404Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02126273512840271,
+      "east_m": 0.00587870180606842,
+      "down_m": 0.06235073506832123
+    },
+    "readings": {
+      "methane_ppm": 1645.57,
+      "carbon_monoxide_ppm": 20.31,
+      "temperature_c": 35.4,
+      "humidity_percent": 81.89
+    }
+  },
+  {
+    "id": "1795025003287-3zrf66",
+    "timestamp": "2026-11-10T18:25:51.693113+00:00",
+    "received_at": "2026-11-18T18:03:23.287Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.020969267934560776,
+      "east_m": 0.005583442281931639,
+      "down_m": 0.06177636981010437
+    },
+    "readings": {
+      "methane_ppm": 1545.99,
+      "carbon_monoxide_ppm": 22.96,
+      "temperature_c": 33.76,
+      "humidity_percent": 75.62
+    }
+  },
+  {
+    "id": "1795025003179-hejhrr",
+    "timestamp": "2026-11-10T18:25:51.363292+00:00",
+    "received_at": "2026-11-18T18:03:23.179Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02055811882019043,
+      "east_m": 0.005303750280290842,
+      "down_m": 0.061200231313705444
+    },
+    "readings": {
+      "methane_ppm": 2372.58,
+      "carbon_monoxide_ppm": 19.44,
+      "temperature_c": 36.16,
+      "humidity_percent": 83.55
+    }
+  },
+  {
+    "id": "1795025003055-93tfup",
+    "timestamp": "2026-11-10T18:25:51.147390+00:00",
+    "received_at": "2026-11-18T18:03:23.055Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.02032642625272274,
+      "east_m": 0.005157109349966049,
+      "down_m": 0.06082609295845032
+    },
+    "readings": {
+      "methane_ppm": 2246.77,
+      "carbon_monoxide_ppm": 19.34,
+      "temperature_c": 32.59,
+      "humidity_percent": 79.51
+    }
+  },
+  {
+    "id": "1795025002948-jm1lhl",
+    "timestamp": "2026-11-10T18:25:51.087890+00:00",
+    "received_at": "2026-11-18T18:03:22.948Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01998577080667019,
+      "east_m": 0.004886149894446135,
+      "down_m": 0.059981122612953186
+    },
+    "readings": {
+      "methane_ppm": 1568.42,
+      "carbon_monoxide_ppm": 21.31,
+      "temperature_c": 37.53,
+      "humidity_percent": 84.96
+    }
+  },
+  {
+    "id": "1795025002824-l9wtwf",
+    "timestamp": "2026-11-10T18:25:50.788919+00:00",
+    "received_at": "2026-11-18T18:03:22.824Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.019534138962626457,
+      "east_m": 0.00462311739102006,
+      "down_m": 0.05948188900947571
+    },
+    "readings": {
+      "methane_ppm": 2218.72,
+      "carbon_monoxide_ppm": 22.59,
+      "temperature_c": 37.23,
+      "humidity_percent": 70.54
+    }
+  },
+  {
+    "id": "1795025002717-52noej",
+    "timestamp": "2026-11-10T18:25:50.619206+00:00",
+    "received_at": "2026-11-18T18:03:22.717Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01925082504749298,
+      "east_m": 0.004435526207089424,
+      "down_m": 0.05929127335548401
+    },
+    "readings": {
+      "methane_ppm": 2352.34,
+      "carbon_monoxide_ppm": 23.59,
+      "temperature_c": 34.28,
+      "humidity_percent": 74.75
+    }
+  },
+  {
+    "id": "1795025002611-1dozce",
+    "timestamp": "2026-11-10T18:25:50.457922+00:00",
+    "received_at": "2026-11-18T18:03:22.612Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01895996928215027,
+      "east_m": 0.004239095374941826,
+      "down_m": 0.05922657251358032
+    },
+    "readings": {
+      "methane_ppm": 1838.56,
+      "carbon_monoxide_ppm": 21.93,
+      "temperature_c": 35.9,
+      "humidity_percent": 82.78
+    }
+  },
+  {
+    "id": "1795025002504-5lpvyv",
+    "timestamp": "2026-11-10T18:25:50.243196+00:00",
+    "received_at": "2026-11-18T18:03:22.504Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01852552965283394,
+      "east_m": 0.003924108110368252,
+      "down_m": 0.0589991956949234
+    },
+    "readings": {
+      "methane_ppm": 2154.78,
+      "carbon_monoxide_ppm": 16.54,
+      "temperature_c": 34.82,
+      "humidity_percent": 84.54
+    }
+  },
+  {
+    "id": "1795025002397-nsklf6",
+    "timestamp": "2026-11-10T18:25:50.092550+00:00",
+    "received_at": "2026-11-18T18:03:22.397Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01821501925587654,
+      "east_m": 0.0037011601962149143,
+      "down_m": 0.05886681377887726
+    },
+    "readings": {
+      "methane_ppm": 2025.95,
+      "carbon_monoxide_ppm": 19.57,
+      "temperature_c": 36.33,
+      "humidity_percent": 76.15
+    }
+  },
+  {
+    "id": "1795025002290-0ahuq9",
+    "timestamp": "2026-11-10T18:25:49.890873+00:00",
+    "received_at": "2026-11-18T18:03:22.290Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.017889847978949547,
+      "east_m": 0.0035486954730004072,
+      "down_m": 0.058734580874443054
+    },
+    "readings": {
+      "methane_ppm": 2090.18,
+      "carbon_monoxide_ppm": 23.7,
+      "temperature_c": 37.25,
+      "humidity_percent": 76.6
+    }
+  },
+  {
+    "id": "1795025002184-297eto",
+    "timestamp": "2026-11-10T18:25:49.718597+00:00",
+    "received_at": "2026-11-18T18:03:22.184Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01752340793609619,
+      "east_m": 0.0035025966353714466,
+      "down_m": 0.05865985155105591
+    },
+    "readings": {
+      "methane_ppm": 2480.82,
+      "carbon_monoxide_ppm": 19.95,
+      "temperature_c": 32.22,
+      "humidity_percent": 77.53
+    }
+  },
+  {
+    "id": "1795025002074-znmqie",
+    "timestamp": "2026-11-10T18:25:49.547214+00:00",
+    "received_at": "2026-11-18T18:03:22.074Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.017111891880631447,
+      "east_m": 0.0035452840384095907,
+      "down_m": 0.05862390995025635
+    },
+    "readings": {
+      "methane_ppm": 2311.41,
+      "carbon_monoxide_ppm": 18.86,
+      "temperature_c": 35.98,
+      "humidity_percent": 82.31
+    }
+  },
+  {
+    "id": "1795025001967-gabje3",
+    "timestamp": "2026-11-10T18:25:49.342505+00:00",
+    "received_at": "2026-11-18T18:03:21.967Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.01664572022855282,
+      "east_m": 0.0036628893576562405,
+      "down_m": 0.05859389901161194
+    },
+    "readings": {
+      "methane_ppm": 2275.54,
+      "carbon_monoxide_ppm": 15.44,
+      "temperature_c": 36.47,
+      "humidity_percent": 80.58
+    }
+  },
+  {
+    "id": "1795025001839-hlpf68",
+    "timestamp": "2026-11-10T18:25:49.165659+00:00",
+    "received_at": "2026-11-18T18:03:21.839Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.016116445884108543,
+      "east_m": 0.0038593376521021128,
+      "down_m": 0.058733537793159485
+    },
+    "readings": {
+      "methane_ppm": 1688.65,
+      "carbon_monoxide_ppm": 21.97,
+      "temperature_c": 35.43,
+      "humidity_percent": 73.5
+    }
+  },
+  {
+    "id": "1795025001712-ow8hn1",
+    "timestamp": "2026-11-10T18:25:48.998383+00:00",
+    "received_at": "2026-11-18T18:03:21.712Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.015563992783427238,
+      "east_m": 0.004148027393966913,
+      "down_m": 0.05886039137840271
+    },
+    "readings": {
+      "methane_ppm": 2051.92,
+      "carbon_monoxide_ppm": 20.43,
+      "temperature_c": 34.73,
+      "humidity_percent": 74.83
+    }
+  },
+  {
+    "id": "1795025001589-lm1j39",
+    "timestamp": "2026-11-10T18:25:48.844511+00:00",
+    "received_at": "2026-11-18T18:03:21.589Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.015033736824989319,
+      "east_m": 0.004514832980930805,
+      "down_m": 0.05897071957588196
+    },
+    "readings": {
+      "methane_ppm": 1989.64,
+      "carbon_monoxide_ppm": 16.49,
+      "temperature_c": 35.23,
+      "humidity_percent": 75.18
+    }
+  },
+  {
+    "id": "1795025001459-rvjkom",
+    "timestamp": "2026-11-10T18:25:48.641386+00:00",
+    "received_at": "2026-11-18T18:03:21.459Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.014406606554985046,
+      "east_m": 0.005024835001677275,
+      "down_m": 0.05893094837665558
+    },
+    "readings": {
+      "methane_ppm": 1782.84,
+      "carbon_monoxide_ppm": 17.99,
+      "temperature_c": 35.52,
+      "humidity_percent": 84.98
+    }
+  },
+  {
+    "id": "1795025001352-culhi0",
+    "timestamp": "2026-11-10T18:25:48.442488+00:00",
+    "received_at": "2026-11-18T18:03:21.352Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.013938803225755692,
+      "east_m": 0.0054831779561936855,
+      "down_m": 0.05886206030845642
+    },
+    "readings": {
+      "methane_ppm": 1914.94,
+      "carbon_monoxide_ppm": 24.34,
+      "temperature_c": 35.05,
+      "humidity_percent": 82.31
+    }
+  },
+  {
+    "id": "1795025001246-hg67nj",
+    "timestamp": "2026-11-10T18:25:48.308422+00:00",
+    "received_at": "2026-11-18T18:03:21.246Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.013598481193184853,
+      "east_m": 0.005844509694725275,
+      "down_m": 0.058762937784194946
+    },
+    "readings": {
+      "methane_ppm": 2379.33,
+      "carbon_monoxide_ppm": 23.64,
+      "temperature_c": 33.66,
+      "humidity_percent": 81.85
+    }
+  },
+  {
+    "id": "1795025001140-o9n2xf",
+    "timestamp": "2026-11-10T18:25:48.087662+00:00",
+    "received_at": "2026-11-18T18:03:21.140Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.013160552829504013,
+      "east_m": 0.006306024268269539,
+      "down_m": 0.058647751808166504
+    },
+    "readings": {
+      "methane_ppm": 2051.27,
+      "carbon_monoxide_ppm": 18.84,
+      "temperature_c": 37.53,
+      "humidity_percent": 77.62
+    }
+  },
+  {
+    "id": "1795025001031-zudt3h",
+    "timestamp": "2026-11-10T18:25:47.903832+00:00",
+    "received_at": "2026-11-18T18:03:21.031Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.012722495943307877,
+      "east_m": 0.006675295997411013,
+      "down_m": 0.05854588747024536
+    },
+    "readings": {
+      "methane_ppm": 1773.42,
+      "carbon_monoxide_ppm": 23.35,
+      "temperature_c": 37.88,
+      "humidity_percent": 73.66
+    }
+  },
+  {
+    "id": "1795025000923-tebva8",
+    "timestamp": "2026-11-10T18:25:47.889379+00:00",
+    "received_at": "2026-11-18T18:03:20.923Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.012255915440618992,
+      "east_m": 0.006968592293560505,
+      "down_m": 0.05846714973449707
+    },
+    "readings": {
+      "methane_ppm": 2332.14,
+      "carbon_monoxide_ppm": 19.98,
+      "temperature_c": 36.3,
+      "humidity_percent": 77.63
+    }
+  },
+  {
+    "id": "1795025000797-nlg6nt",
+    "timestamp": "2026-11-10T18:25:47.551930+00:00",
+    "received_at": "2026-11-18T18:03:20.797Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.011682534590363503,
+      "east_m": 0.007170548662543297,
+      "down_m": 0.058417126536369324
+    },
+    "readings": {
+      "methane_ppm": 2492.26,
+      "carbon_monoxide_ppm": 24.13,
+      "temperature_c": 34.77,
+      "humidity_percent": 71.76
+    }
+  },
+  {
+    "id": "1795025000690-22looj",
+    "timestamp": "2026-11-10T18:25:47.372114+00:00",
+    "received_at": "2026-11-18T18:03:20.690Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.011374684050679207,
+      "east_m": 0.007211881689727306,
+      "down_m": 0.05844035744667053
+    },
+    "readings": {
+      "methane_ppm": 1658.38,
+      "carbon_monoxide_ppm": 20.51,
+      "temperature_c": 35.31,
+      "humidity_percent": 71.4
+    }
+  },
+  {
+    "id": "1795025000571-c2oqq6",
+    "timestamp": "2026-11-10T18:25:47.196084+00:00",
+    "received_at": "2026-11-18T18:03:20.571Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.010961255989968777,
+      "east_m": 0.0071396129205822945,
+      "down_m": 0.058438241481781006
+    },
+    "readings": {
+      "methane_ppm": 1621.43,
+      "carbon_monoxide_ppm": 24.73,
+      "temperature_c": 35.65,
+      "humidity_percent": 73.59
+    }
+  },
+  {
+    "id": "1795025000464-g13mkb",
+    "timestamp": "2026-11-10T18:25:47.019804+00:00",
+    "received_at": "2026-11-18T18:03:20.464Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.010679461993277073,
+      "east_m": 0.006926886271685362,
+      "down_m": 0.058394283056259155
+    },
+    "readings": {
+      "methane_ppm": 2049.22,
+      "carbon_monoxide_ppm": 24.28,
+      "temperature_c": 34.63,
+      "humidity_percent": 80.47
+    }
+  },
+  {
+    "id": "1795025000342-jvb5zc",
+    "timestamp": "2026-11-10T18:25:46.861648+00:00",
+    "received_at": "2026-11-18T18:03:20.342Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.010555715300142765,
+      "east_m": 0.006716327276080847,
+      "down_m": 0.05836038291454315
+    },
+    "readings": {
+      "methane_ppm": 2256.44,
+      "carbon_monoxide_ppm": 21.25,
+      "temperature_c": 36.56,
+      "humidity_percent": 73.05
+    }
+  },
+  {
+    "id": "1795025000235-ziadr8",
+    "timestamp": "2026-11-10T18:25:46.667078+00:00",
+    "received_at": "2026-11-18T18:03:20.235Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.010398143902420998,
+      "east_m": 0.006358592305332422,
+      "down_m": 0.05839960277080536
+    },
+    "readings": {
+      "methane_ppm": 2042.59,
+      "carbon_monoxide_ppm": 19.13,
+      "temperature_c": 33.13,
+      "humidity_percent": 75.43
+    }
+  },
+  {
+    "id": "1795025000113-j1kba7",
+    "timestamp": "2026-11-10T18:25:46.499078+00:00",
+    "received_at": "2026-11-18T18:03:20.113Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.010234608314931393,
+      "east_m": 0.005905704572796822,
+      "down_m": 0.05851353704929352
+    },
+    "readings": {
+      "methane_ppm": 1904.18,
+      "carbon_monoxide_ppm": 20.15,
+      "temperature_c": 37.93,
+      "humidity_percent": 79.86
+    }
+  },
+  {
+    "id": "1795025000005-97ggyl",
+    "timestamp": "2026-11-10T18:25:46.308530+00:00",
+    "received_at": "2026-11-18T18:03:20.005Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.010043075308203697,
+      "east_m": 0.0052385395392775536,
+      "down_m": 0.058726295828819275
+    },
+    "readings": {
+      "methane_ppm": 1954.83,
+      "carbon_monoxide_ppm": 18.15,
+      "temperature_c": 33.94,
+      "humidity_percent": 84.55
+    }
+  },
+  {
+    "id": "1795024999877-5ckgsi",
+    "timestamp": "2026-11-10T18:25:46.142810+00:00",
+    "received_at": "2026-11-18T18:03:19.877Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009922442957758904,
+      "east_m": 0.004641988780349493,
+      "down_m": 0.05884969234466553
+    },
+    "readings": {
+      "methane_ppm": 1788.22,
+      "carbon_monoxide_ppm": 24.45,
+      "temperature_c": 36.88,
+      "humidity_percent": 78.25
+    }
+  },
+  {
+    "id": "1795024999768-5yvafl",
+    "timestamp": "2026-11-10T18:25:45.974760+00:00",
+    "received_at": "2026-11-18T18:03:19.768Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009841146878898144,
+      "east_m": 0.004018163308501244,
+      "down_m": 0.058953091502189636
+    },
+    "readings": {
+      "methane_ppm": 2170.13,
+      "carbon_monoxide_ppm": 23.58,
+      "temperature_c": 33.98,
+      "humidity_percent": 80.41
+    }
+  },
+  {
+    "id": "1795024999661-i234ze",
+    "timestamp": "2026-11-10T18:25:45.781648+00:00",
+    "received_at": "2026-11-18T18:03:19.661Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009805047884583473,
+      "east_m": 0.003344892058521509,
+      "down_m": 0.059045225381851196
+    },
+    "readings": {
+      "methane_ppm": 1991.73,
+      "carbon_monoxide_ppm": 15.91,
+      "temperature_c": 34.09,
+      "humidity_percent": 75
+    }
+  },
+  {
+    "id": "1795024999552-eu94h3",
+    "timestamp": "2026-11-10T18:25:45.601792+00:00",
+    "received_at": "2026-11-18T18:03:19.552Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009798970073461533,
+      "east_m": 0.002587394556030631,
+      "down_m": 0.059132978320121765
+    },
+    "readings": {
+      "methane_ppm": 2416.07,
+      "carbon_monoxide_ppm": 16.81,
+      "temperature_c": 35.51,
+      "humidity_percent": 79.52
+    }
+  },
+  {
+    "id": "1795024999445-91ixwi",
+    "timestamp": "2026-11-10T18:25:45.408280+00:00",
+    "received_at": "2026-11-18T18:03:19.445Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.00980585627257824,
+      "east_m": 0.0015353079652413726,
+      "down_m": 0.05925232172012329
+    },
+    "readings": {
+      "methane_ppm": 1540.23,
+      "carbon_monoxide_ppm": 22.56,
+      "temperature_c": 34.82,
+      "humidity_percent": 79.77
+    }
+  },
+  {
+    "id": "1795024999338-lzcsi7",
+    "timestamp": "2026-11-10T18:25:45.238342+00:00",
+    "received_at": "2026-11-18T18:03:19.338Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009807197377085686,
+      "east_m": 0.0006421171710826457,
+      "down_m": 0.05935543775558472
+    },
+    "readings": {
+      "methane_ppm": 2450.79,
+      "carbon_monoxide_ppm": 25,
+      "temperature_c": 36.03,
+      "humidity_percent": 74.04
+    }
+  },
+  {
+    "id": "1795024999231-i1y0sv",
+    "timestamp": "2026-11-10T18:25:45.044767+00:00",
+    "received_at": "2026-11-18T18:03:19.231Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009756743907928467,
+      "east_m": -0.0002723418001551181,
+      "down_m": 0.059390634298324585
+    },
+    "readings": {
+      "methane_ppm": 1591.33,
+      "carbon_monoxide_ppm": 24.62,
+      "temperature_c": 37.02,
+      "humidity_percent": 78.63
+    }
+  },
+  {
+    "id": "1795024999122-ubrlyn",
+    "timestamp": "2026-11-10T18:25:44.855411+00:00",
+    "received_at": "2026-11-18T18:03:19.122Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.009626850485801697,
+      "east_m": -0.0013852235861122608,
+      "down_m": 0.05943363904953003
+    },
+    "readings": {
+      "methane_ppm": 1539.86,
+      "carbon_monoxide_ppm": 19.32,
+      "temperature_c": 33.93,
+      "humidity_percent": 73.76
+    }
+  },
+  {
+    "id": "1795024999007-m2hrfo",
+    "timestamp": "2026-11-10T18:25:44.703566+00:00",
+    "received_at": "2026-11-18T18:03:19.007Z",
+    "model": "RandomForestClassifier",
+    "sensor_source": "SIMULATED_TEST_DATA",
+    "predicted_hazard_zone": true,
+    "hazard_probability": 1,
+    "position_ned": {
+      "north_m": 0.00951154250651598,
+      "east_m": -0.0020070094615221024,
+      "down_m": 0.05943773686885834
+    },
+    "readings": {
+      "methane_ppm": 2442.68,
+      "carbon_monoxide_ppm": 20,
+      "temperature_c": 34.96,
+      "humidity_percent": 71.21
+    }
+  }
+]
